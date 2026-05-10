@@ -1,0 +1,4 @@
+Epoch 1
+Training loss : 3.8327 | Validation loss : 3.8458
+Generated     : Harry looked at the   “What’s going to get to get  was a good,” said Harry, “I’ve got to  was a little,”   “I’
+----------------------------------------------------------------------

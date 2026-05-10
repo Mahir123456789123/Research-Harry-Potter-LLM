@@ -1,0 +1,296 @@
+Epoch 1
+Training loss : 5.8693 | Validation loss : 5.6265
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 2
+Training loss : 4.9064 | Validation loss : 4.9753
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 3
+Training loss : 5.2612 | Validation loss : 5.2491
+Generated     : Harry looked at                                 �s,’s,’s       
+----------------------------------------------------------------------
+Epoch 4
+Training loss : 5.4723 | Validation loss : 5.5355
+Generated     : Harry looked at  “““““““““““““““”  “““ “““�
+----------------------------------------------------------------------
+Epoch 5
+Training loss : 6.2328 | Validation loss : 5.7945
+Generated     : Harry looked at                      �                      �    
+----------------------------------------------------------------------
+Epoch 6
+Training loss : 5.5606 | Validation loss : 5.2969
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 7
+Training loss : 6.2225 | Validation loss : 6.1316
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 8
+Training loss : 4.8582 | Validation loss : 4.9985
+Generated     : Harry looked at         ” said,” said    I” said                          
+----------------------------------------------------------------------
+Epoch 9
+Training loss : 5.6340 | Validation loss : 5.5342
+Generated     : Harry looked at,,   ,,,,,,,,,,,,,,,,,,,,,,,,,,,”                
+----------------------------------------------------------------------
+Epoch 10
+Training loss : 5.7875 | Validation loss : 5.8896
+Generated     : Harry looked at      �  �   �      �   �  �  �  �                
+----------------------------------------------------------------------
+Epoch 11
+Training loss : 5.3715 | Validation loss : 5.4489
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 12
+Training loss : 5.4352 | Validation loss : 5.3215
+Generated     : Harry looked at,       ”                                        
+----------------------------------------------------------------------
+Epoch 13
+Training loss : 4.8303 | Validation loss : 4.9326
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 14
+Training loss : 5.1386 | Validation loss : 5.5027
+Generated     : Harry looked at            ’’,’,’,,                       ’t
+----------------------------------------------------------------------
+Epoch 15
+Training loss : 5.2461 | Validation loss : 5.5420
+Generated     : Harry looked at    ’s  ’s  ’s,  ’s,  �  ’s,  ’s,  ’,  ���I
+----------------------------------------------------------------------
+Epoch 16
+Training loss : 5.4864 | Validation loss : 5.3865
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 17
+Training loss : 5.8703 | Validation loss : 5.1351
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 18
+Training loss : 5.7030 | Validation loss : 5.4975
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 19
+Training loss : 5.1368 | Validation loss : 4.7543
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 1
+Training loss : 5.8693 | Validation loss : 5.6265
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 2
+Training loss : 4.9064 | Validation loss : 4.9753
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 3
+Training loss : 5.2612 | Validation loss : 5.2491
+Generated     : Harry looked at                                 �s,’s,’s       
+----------------------------------------------------------------------
+Epoch 4
+Training loss : 5.4723 | Validation loss : 5.5355
+Generated     : Harry looked at  “““““““““““““““”  “““ “““�
+----------------------------------------------------------------------
+Epoch 5
+Training loss : 6.2328 | Validation loss : 5.7945
+Generated     : Harry looked at                      �                      �    
+----------------------------------------------------------------------
+Epoch 6
+Training loss : 5.5606 | Validation loss : 5.2969
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 7
+Training loss : 6.2225 | Validation loss : 6.1316
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 8
+Training loss : 4.8582 | Validation loss : 4.9985
+Generated     : Harry looked at         ” said,” said    I” said                          
+----------------------------------------------------------------------
+Epoch 9
+Training loss : 5.6340 | Validation loss : 5.5342
+Generated     : Harry looked at,,   ,,,,,,,,,,,,,,,,,,,,,,,,,,,”                
+----------------------------------------------------------------------
+Epoch 10
+Training loss : 5.7875 | Validation loss : 5.8896
+Generated     : Harry looked at      �  �   �      �   �  �  �  �                
+----------------------------------------------------------------------
+Epoch 11
+Training loss : 5.3715 | Validation loss : 5.4489
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 12
+Training loss : 5.4352 | Validation loss : 5.3215
+Generated     : Harry looked at,       ”                                        
+----------------------------------------------------------------------
+Epoch 13
+Training loss : 4.8303 | Validation loss : 4.9326
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 14
+Training loss : 5.1386 | Validation loss : 5.5027
+Generated     : Harry looked at            ’’,’,’,,                       ’t
+----------------------------------------------------------------------
+Epoch 15
+Training loss : 5.2461 | Validation loss : 5.5420
+Generated     : Harry looked at    ’s  ’s  ’s,  ’s,  �  ’s,  ’s,  ’,  ���I
+----------------------------------------------------------------------
+Epoch 16
+Training loss : 5.4864 | Validation loss : 5.3865
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 17
+Training loss : 5.8703 | Validation loss : 5.1351
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 18
+Training loss : 5.7030 | Validation loss : 5.4975
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 19
+Training loss : 5.1368 | Validation loss : 4.7543
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 20
+Training loss : 5.3468 | Validation loss : 5.1338
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 21
+Training loss : 5.5371 | Validation loss : 5.3332
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 22
+Training loss : 5.3396 | Validation loss : 5.2501
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 23
+Training loss : 5.4440 | Validation loss : 5.4560
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 24
+Training loss : 5.4728 | Validation loss : 5.4053
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 25
+Training loss : 4.9227 | Validation loss : 5.1807
+Generated     : Harry looked at.     “He,“I”  ”    ”  ”“I“I“I”   “I,” 
+----------------------------------------------------------------------
+Epoch 26
+Training loss : 5.6202 | Validation loss : 5.2815
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 27
+Training loss : 5.4792 | Validation loss : 5.0936
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 28
+Training loss : 5.6586 | Validation loss : 5.4492
+Generated     : Harry looked at   s,         s,’s                            s, 
+----------------------------------------------------------------------
+Epoch 29
+Training loss : 5.1331 | Validation loss : 5.0109
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 30
+Training loss : 5.1496 | Validation loss : 5.3801
+Generated     : Harry looked at                                   �,“           
+----------------------------------------------------------------------
+Epoch 31
+Training loss : 4.8141 | Validation loss : 4.9113
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 32
+Training loss : 4.5522 | Validation loss : 4.2846
+Generated     : Harry looked at  ”  “I”  ”  ”  ”  ”  ”  ”  ”  ”  ”  �
+----------------------------------------------------------------------
+Epoch 33
+Training loss : 5.2012 | Validation loss : 5.2188
+Generated     : Harry looked at   ” said” said” said” said“I” said” said” said” said” said” said” said” said” said” said”
+----------------------------------------------------------------------
+Epoch 34
+Training loss : 5.0190 | Validation loss : 5.1059
+Generated     : Harry looked at   I,               I’s                          
+----------------------------------------------------------------------
+Epoch 35
+Training loss : 5.1300 | Validation loss : 5.3355
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 36
+Training loss : 5.1035 | Validation loss : 5.3017
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 37
+Training loss : 4.6158 | Validation loss : 4.9597
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 38
+Training loss : 5.5316 | Validation loss : 5.5668
+Generated     : Harry looked at �                                                
+----------------------------------------------------------------------
+Epoch 39
+Training loss : 4.2662 | Validation loss : 5.1188
+Generated     : Harry looked at,        “I,                     “I,            
+----------------------------------------------------------------------
+Epoch 40
+Training loss : 4.6544 | Validation loss : 5.1013
+Generated     : Harry looked at                                                 I
+----------------------------------------------------------------------
+Epoch 36
+Training loss : 5.6093 | Validation loss : 5.4186
+Generated     : Harry looked at  “I,  ’s    ’ s                   “s    s    
+----------------------------------------------------------------------
+Epoch 37
+Training loss : 5.0113 | Validation loss : 5.1305
+Generated     : Harry looked at”�t                                             �
+----------------------------------------------------------------------
+Epoch 38
+Training loss : 5.6763 | Validation loss : 5.5896
+Generated     : Harry looked at    ’s  ’s   ’���s    ’.    ’.       ’s     
+----------------------------------------------------------------------
+Epoch 39
+Training loss : 5.2327 | Validation loss : 5.3722
+Generated     : Harry looked at  said   �s  ”“I“I” said Harry.  ” said  ” said” said  ” said Harry.   ” said Harry�
+----------------------------------------------------------------------
+Epoch 40
+Training loss : 5.8213 | Validation loss : 5.3289
+Generated     : Harry looked at                 s,           s                   
+----------------------------------------------------------------------
+Epoch 41
+Training loss : 5.5040 | Validation loss : 5.2706
+Generated     : Harry looked at                                                ”
+----------------------------------------------------------------------
+Epoch 42
+Training loss : 4.6141 | Validation loss : 4.4566
+Generated     : Harry looked at the                                                 
+----------------------------------------------------------------------
+Epoch 43
+Training loss : 5.1413 | Validation loss : 5.2131
+Generated     : Harry looked at  � �  �                                          
+----------------------------------------------------------------------
+Epoch 44
+Training loss : 5.2586 | Validation loss : 5.1115
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 45
+Training loss : 5.3833 | Validation loss : 5.4118
+Generated     : Harry looked at  “    ’   ,                   �,               
+----------------------------------------------------------------------
+Epoch 46
+Training loss : 4.8661 | Validation loss : 4.9026
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 47
+Training loss : 5.5396 | Validation loss : 5.5062
+Generated     : Harry looked at                         s  �                     
+----------------------------------------------------------------------
+Epoch 48
+Training loss : 5.1577 | Validation loss : 5.2876
+Generated     : Harry looked at                                                  
+----------------------------------------------------------------------
+Epoch 49
+Training loss : 4.8503 | Validation loss : 5.2048
+Generated     : Harry looked at                ’s    ’s                 ’s    
+----------------------------------------------------------------------
+Epoch 50
+Training loss : 5.3012 | Validation loss : 5.6079
+Generated     : Harry looked at �,,  ”  “ “”   “ “ “  “ “ “ “ “ ”  �
+----------------------------------------------------------------------

@@ -1,0 +1,20 @@
+Epoch 1
+Training loss : 3.8327 | Validation loss : 3.8458
+Generated     : Harry looked at the   “What’s going to get to get  was a good,” said Harry, “I’ve got to  was a little,”   “I’
+----------------------------------------------------------------------
+Epoch 2
+Training loss : 3.7613 | Validation loss : 3.8071
+Generated     : Harry looked at  him.   “I’m not to be a bit   “I’m not to get out of course,” said Harry, “I’m   “
+----------------------------------------------------------------------
+Epoch 3
+Training loss : 3.5038 | Validation loss : 3.5809
+Generated     : Harry looked at the  the door. “I’m not going to be able to  the Quidditch World Cup,” said Harry. “I’m   “I’m not going to
+----------------------------------------------------------------------
+Epoch 4
+Training loss : 3.2037 | Validation loss : 3.4322
+Generated     : Harry looked at him.   “I’m not sure you’re going to get rid of the  house,” said Ron, “but I’m  got it.”   �
+----------------------------------------------------------------------
+Epoch 5
+Training loss : 3.2702 | Validation loss : 3.3246
+Generated     : Harry looked at him.   “What’s going to do?” said Ron. “It’s not a  bit of people who’s got to be able to be  to be able to be
+----------------------------------------------------------------------

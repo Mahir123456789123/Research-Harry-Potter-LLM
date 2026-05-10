@@ -1,0 +1,100 @@
+Epoch 1
+Training loss : 3.8327 | Validation loss : 3.8458
+Generated     : Harry looked at the   “What’s going to get to get  was a good,” said Harry, “I’ve got to  was a little,”   “I’
+----------------------------------------------------------------------
+Epoch 2
+Training loss : 3.7613 | Validation loss : 3.8071
+Generated     : Harry looked at  him.   “I’m not to be a bit   “I’m not to get out of course,” said Harry, “I’m   “
+----------------------------------------------------------------------
+Epoch 3
+Training loss : 3.5038 | Validation loss : 3.5809
+Generated     : Harry looked at the  the door. “I’m not going to be able to  the Quidditch World Cup,” said Harry. “I’m   “I’m not going to
+----------------------------------------------------------------------
+Epoch 4
+Training loss : 3.2037 | Validation loss : 3.4322
+Generated     : Harry looked at him.   “I’m not sure you’re going to get rid of the  house,” said Ron, “but I’m  got it.”   �
+----------------------------------------------------------------------
+Epoch 5
+Training loss : 3.2702 | Validation loss : 3.3246
+Generated     : Harry looked at him.   “What’s going to do?” said Ron. “It’s not a  bit of people who’s got to be able to be  to be able to be
+----------------------------------------------------------------------
+Epoch 6
+Training loss : 2.8666 | Validation loss : 3.2856
+Generated     : Harry looked at him.   “I’m going to tell you what you’ve done,” said  Harry, who was still staring at him. “I’ve got  you to go to the
+----------------------------------------------------------------------
+Epoch 7
+Training loss : 2.7269 | Validation loss : 3.2506
+Generated     : Harry looked at him.   “I’m sorry,” said Harry, “I’m sorry — ”   “I’m sorry,” said Harry, “I’m
+----------------------------------------------------------------------
+Epoch 8
+Training loss : 1.9244 | Validation loss : 3.2328
+Generated     : Harry looked at him.   “I’m sorry,” said Harry, looking around. “I’m  not going to go and get a few minutes.”   “I’m
+----------------------------------------------------------------------
+Epoch 9
+Training loss : 2.3026 | Validation loss : 3.2108
+Generated     : Harry looked at him.   “I’m sorry to see you,” said Dumbledore. “I am   Harry Potter and the Goblet of Fire - J.K. Rowling   “I am not
+----------------------------------------------------------------------
+Epoch 10
+Training loss : 1.9589 | Validation loss : 3.3294
+Generated     : Harry looked at him.   “You’re not going to be here,” said Harry. “You’re  going to be in the hospital wing.”   “You’re not
+----------------------------------------------------------------------
+Epoch 11
+Training loss : 1.6638 | Validation loss : 3.3107
+Generated     : Harry looked at him.   “I’m sorry to see you,” said Harry, “but I’m afraid you’re  just going to be fine.”   “I�
+----------------------------------------------------------------------
+Epoch 12
+Training loss : 1.8682 | Validation loss : 3.4634
+Generated     : Harry looked at him.   “I don’t know what you’ve done,” said Ron.   “Well,” said Harry, who had just noticed the color of  his mouth. �
+----------------------------------------------------------------------
+Epoch 13
+Training loss : 1.4590 | Validation loss : 3.4578
+Generated     : Harry looked at his  feet. “I’m going to see you.”   “I’m going to have to go to the hospital wing,” said  Harry. “I’ve
+----------------------------------------------------------------------
+Epoch 14
+Training loss : 1.4038 | Validation loss : 3.6299
+Generated     : Harry looked at him, and  Dumbledore, and Harry, and Harry knew that Dumbledore  was going to be going to be going to tell him,  that Dumbledore was going to be going to be going to help  him.  
+----------------------------------------------------------------------
+Epoch 15
+Training loss : 1.2708 | Validation loss : 3.6460
+Generated     : Harry looked at him.   “I’m not sure,” said Harry. “I’m talking about  Hagrid.”   “I’m talking about him,”
+----------------------------------------------------------------------
+Epoch 16
+Training loss : 1.2073 | Validation loss : 3.8217
+Generated     : Harry looked at him.   “I’m not doing it,” said Hermione quietly. “It’s just  odd...”   “Well, it’s not the first time,
+----------------------------------------------------------------------
+Epoch 17
+Training loss : 0.8882 | Validation loss : 3.8618
+Generated     : Harry looked at him, and he was constantly  flexing his fingers.   “I’m sorry,” he said, looking suddenly suspiciously. “I’m  having a good Keeper, I’
+----------------------------------------------------------------------
+Epoch 18
+Training loss : 0.9950 | Validation loss : 3.9256
+Generated     : Harry looked at him.   “I’m fine,” he said. “I’m all right.”   “I’m fine,” said Harry, “but it�
+----------------------------------------------------------------------
+Epoch 19
+Training loss : 0.4139 | Validation loss : 3.9341
+Generated     : Harry looked at him.   “I’ve heard you, Potter,” he said.   “Yes, I did,” said Harry.   “Very good,” said Dumbledore. �
+----------------------------------------------------------------------
+Epoch 20
+Training loss : 0.7895 | Validation loss : 3.9978
+Generated     : Harry looked at him.   “I know you know, Harry Potter,” said Dumbledore  quietly. “Are you trying to get to the Dursleys?”   “Of course I did, Harry
+----------------------------------------------------------------------
+Epoch 21
+Training loss : 0.6294 | Validation loss : 4.0520
+Generated     : Harry looked at him, and saw that he was  his hands were itching to be cut into his  head.   “What’s that?” said Ron.   “Well ...”   
+----------------------------------------------------------------------
+Epoch 22
+Training loss : 0.6410 | Validation loss : 4.1594
+Generated     : Harry looked at him.   “C’mon,” he said. “I’ve been wondering whether  something happened tonight.”   “Oh no,” said Ron, and he left
+----------------------------------------------------------------------
+Epoch 23
+Training loss : 0.3601 | Validation loss : 4.1274
+Generated     : Harry looked at him.   “What’s Scabbers?” Ron said. “How about  you?”   “Definitely Scabbers,” said Ron. “He looks
+----------------------------------------------------------------------
+Epoch 24
+Training loss : 0.7047 | Validation loss : 4.2660
+Generated     : Harry looked at him.   “I’m from him,” he said. “I’m getting to think — ”   “You’re being ‘on’ in a right state
+----------------------------------------------------------------------
+Epoch 25
+Training loss : 0.5044 | Validation loss : 4.1373
+Generated     : Harry looked at him.   “You’ve got a clue as your mother’s one of a  father’s,” said Sirius, in what he said.   “How d’you
+----------------------------------------------------------------------

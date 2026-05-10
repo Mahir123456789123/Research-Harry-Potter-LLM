@@ -1,0 +1,200 @@
+Epoch 1
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 2
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 3
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 4
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 5
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 6
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 7
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 8
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 9
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 10
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 11
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 12
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 13
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 14
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 15
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 16
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 17
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 18
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 19
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 20
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 21
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 22
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 23
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 24
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 25
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 26
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 27
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 28
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 29
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 30
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 31
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 32
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 33
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 34
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 35
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 36
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 37
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 38
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 39
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 40
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 41
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 42
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 43
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 44
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 45
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 46
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 47
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 48
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 49
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------
+Epoch 50
+Training loss : nan | Validation loss : nan
+Generated     : Harry looked at!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+----------------------------------------------------------------------

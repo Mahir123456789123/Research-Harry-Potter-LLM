@@ -1,0 +1,200 @@
+Epoch 1
+Training loss : 3.5324 | Validation loss : 3.6504
+Generated     : Harry looked at the  the door.   “What’s a good,” said Harry, who was  was a little, and Hermione.   “What’s a good-Who?”
+----------------------------------------------------------------------
+Epoch 2
+Training loss : 3.1617 | Validation loss : 3.4402
+Generated     : Harry looked at him.   “I’ve got to go to go to go to the forest,” said  Ron, “but I’m going to be able to be a bit of  yourself.
+----------------------------------------------------------------------
+Epoch 3
+Training loss : 2.9750 | Validation loss : 3.3650
+Generated     : Harry looked at him.   “I’m not going to be able to be able to be  in the hospital wing,” said Harry. “I’m not going to be able to be  in the
+----------------------------------------------------------------------
+Epoch 4
+Training loss : 2.6163 | Validation loss : 3.2897
+Generated     : Harry looked at him.   “I’m not going to see you,” said Harry. “I’m not  going to get you.”   “I’m not,�
+----------------------------------------------------------------------
+Epoch 5
+Training loss : 2.5590 | Validation loss : 3.3166
+Generated     : Harry looked at him.   “What’s going on?” Harry asked.   “It’s not a matter,” said Ron. “It’s not a  bit of it
+----------------------------------------------------------------------
+Epoch 6
+Training loss : 2.0339 | Validation loss : 3.3171
+Generated     : Harry looked at him.   “I’m not sure you’ve got to go to the hospital wing,” said  Hermione. “I’ve never seen it.”   “
+----------------------------------------------------------------------
+Epoch 7
+Training loss : 1.7781 | Validation loss : 3.3661
+Generated     : Harry looked at him.   “I’m sorry to see you,” said Harry.   “I’m sorry,” said Lupin. “I’m sorry, I’m
+----------------------------------------------------------------------
+Epoch 8
+Training loss : 1.1463 | Validation loss : 3.5133
+Generated     : Harry looked at him.   “I’m sorry to tell you,” he said. “I’m not  not going to go back to Hogwarts.”   “I’m not
+----------------------------------------------------------------------
+Epoch 9
+Training loss : 1.1463 | Validation loss : 3.6943
+Generated     : Harry looked at him.   “I’m sorry to see you in my office,” said Harry.   “You’re not in the Order!” said Ron. “I’m not
+----------------------------------------------------------------------
+Epoch 10
+Training loss : 0.8308 | Validation loss : 3.8591
+Generated     : Harry looked at him.   “You’re not going to have to tell what’s happened to him,” said  Harry.   “You can’t,” said Hermione, looking around
+----------------------------------------------------------------------
+Epoch 11
+Training loss : 0.5782 | Validation loss : 4.0412
+Generated     : Harry looked at him.   “I’m sorry to hear you talking about the place!” said  Snape, with a sneering look. “You will be  checking that again, I shall not have to
+----------------------------------------------------------------------
+Epoch 12
+Training loss : 0.5322 | Validation loss : 4.1941
+Generated     : Harry looked at him.   “I didn’t know what to do,” he said quietly. “I just wondered,  how.”   “Why?” said Harry.   
+----------------------------------------------------------------------
+Epoch 13
+Training loss : 0.3496 | Validation loss : 4.3751
+Generated     : Harry looked at him.   “I’m not going to let them in,” said Hermione.   “But that’s not much time,” said Harry, shaking his head  and starting to
+----------------------------------------------------------------------
+Epoch 14
+Training loss : 0.2958 | Validation loss : 4.5188
+Generated     : Harry looked at him, and for a moment, then  he saw that he had once belonged to Ron and  Hermione.   “Hi, Harry,” he said, and he was sure that Ron  was looking at
+----------------------------------------------------------------------
+Epoch 15
+Training loss : 0.2153 | Validation loss : 4.6951
+Generated     : Harry looked at him.   “I’m to hear you’ve been working out of the  lake and about your room you haven’t  been to think about it.”   “What
+----------------------------------------------------------------------
+Epoch 16
+Training loss : 0.2052 | Validation loss : 4.8274
+Generated     : Harry looked at him. “What happened? Are you all right? Are  you ill?”   “Where’s the point?” asked Hermione, as Harry, Ron  and Hermione shook hands.  
+----------------------------------------------------------------------
+Epoch 17
+Training loss : 0.1345 | Validation loss : 4.8760
+Generated     : Harry looked at him, openmouthed.   “I’m really sorry to come back,” he said. “I’m not  understand; I’ve had to read.” 
+----------------------------------------------------------------------
+Epoch 18
+Training loss : 0.1089 | Validation loss : 4.9211
+Generated     : Harry looked at him in a satisfied tone.   “Why didn’t you just drop a couple of subjects?”   “It’s not — ” Harry began. He was pale and  looked
+----------------------------------------------------------------------
+Epoch 19
+Training loss : 0.0567 | Validation loss : 5.0472
+Generated     : Harry looked at him. “What happened? Are you all right? Are  you ill?”   “Leave it to me,” said Harry quickly. He was keen Fred and  George to giggle at the moment
+----------------------------------------------------------------------
+Epoch 20
+Training loss : 0.0872 | Validation loss : 5.1678
+Generated     : Harry looked at him. “I can’t understand  good-bye. ... Let me see ... five points every time  your time. ...”   And he told her what had happened in Madam Pomfrey  
+----------------------------------------------------------------------
+Epoch 21
+Training loss : 0.0802 | Validation loss : 5.1739
+Generated     : Harry looked at him,  looking at Ron and Hermione, who nodded, suddenly  clenched in his hand, looking ha haughty and  began still.   “You’re going to be careful?�
+----------------------------------------------------------------------
+Epoch 22
+Training loss : 0.0978 | Validation loss : 5.0766
+Generated     : Harry looked at him.   “Then you might have to go back to the Dursleys and   off for the first one.”   He was looking from one to the other two of them.  The sunlit
+----------------------------------------------------------------------
+Epoch 23
+Training loss : 0.0493 | Validation loss : 5.2920
+Generated     : Harry looked at him. “You’re  gone awing, are you?”   Harry tried to say “I don’t know what’s going on,  Hermione? How exactly did you
+----------------------------------------------------------------------
+Epoch 24
+Training loss : 0.0980 | Validation loss : 5.2697
+Generated     : Harry looked at him,  then said, “And Dumbledore was right?”   “I know you were here,” said Dumbledore. “I have been  taken.”   “What
+----------------------------------------------------------------------
+Epoch 25
+Training loss : 0.0653 | Validation loss : 5.3230
+Generated     : Harry looked at him. “You’ve got to trust  him. You know they’re back on the grounds and  you’re going to tell me what’s happened.”   Harry and Ron
+----------------------------------------------------------------------
+Epoch 26
+Training loss : 0.0526 | Validation loss : 5.1317
+Generated     : Harry looked at him.   “You can’t put that name in?” asked Hermione.   “No,” said Harry. “I mean, I really fancied a  cauldron and it
+----------------------------------------------------------------------
+Epoch 27
+Training loss : 0.0879 | Validation loss : 5.2642
+Generated     : Harry looked at her.   “I — ” said Hermione, looking anxious.   “You know,” she said uncertainly.   “I’m not worrying about her,” said Harry
+----------------------------------------------------------------------
+Epoch 28
+Training loss : 0.0802 | Validation loss : 5.2496
+Generated     : Harry looked at him.   “I don’t know what the tasks are these,” said Hermione  nervously.   “D’you think so,” said Harry. “I don
+----------------------------------------------------------------------
+Epoch 29
+Training loss : 0.0511 | Validation loss : 5.2048
+Generated     : Harry looked at him, and for a moment he  felt as though his stomach was trying to get a  word of gratitude when he spoke.   “Well, the whole school needs night.”   He was finding it
+----------------------------------------------------------------------
+Epoch 30
+Training loss : 0.0511 | Validation loss : 5.2728
+Generated     : Harry looked at him.   “You’ll be okay,” said Hermione briskly. “Why don’t you?”   “Arthur!” said Ginny tentatively, for Hermione still 
+----------------------------------------------------------------------
+Epoch 31
+Training loss : 0.0355 | Validation loss : 5.3652
+Generated     : Harry looked at him.   “ Well, that’s right,” he said. “Why, what does it  mean?”   “I don’t think they can’t stop
+----------------------------------------------------------------------
+Epoch 32
+Training loss : 0.0525 | Validation loss : 5.2350
+Generated     : Harry looked at him,  struck by the look on his face he saw Ron and  Hermione sitting alone, examining the paper under the  pink.   “Why’d you stop me?” he said
+----------------------------------------------------------------------
+Epoch 33
+Training loss : 0.0645 | Validation loss : 5.2910
+Generated     : Harry looked at him, and with a great fury on  the face he saw the scar on his forehead.   The scar on his forehead looked back in the bright  light as though they were all staring at him, the water  light
+----------------------------------------------------------------------
+Epoch 34
+Training loss : 0.0686 | Validation loss : 5.4494
+Generated     : Harry looked at him, still smiling.   “Professor Snape was trying to see him at all,” he said. “I  mean, when he was looking for him I saw the most  important. I have been sure
+----------------------------------------------------------------------
+Epoch 35
+Training loss : 0.0782 | Validation loss : 5.2977
+Generated     : Harry looked at him,  taken aback.   “You killed my parents,” said Sirius, shaking his head. “What’s the  pain about?”   “He doesn’
+----------------------------------------------------------------------
+Epoch 36
+Training loss : 0.0582 | Validation loss : 5.4068
+Generated     : Harry looked at him.   “What’s going on?” he asked her, and he stretched  out his head in the air.   “I don’t know,” said Sirius slowly.
+----------------------------------------------------------------------
+Epoch 37
+Training loss : 0.0636 | Validation loss : 5.4585
+Generated     : Harry looked at him.   “I’m to hear that Voldemort’s name and I saw you  not even a Death Eater!” he said, now taking a  laugh. “I’ve been
+----------------------------------------------------------------------
+Epoch 38
+Training loss : 0.0573 | Validation loss : 5.3286
+Generated     : Harry looked at him.   “I didn’t mean to tell you,” he said suddenly, “am  what I’d like to.”   He pulled out a pud and began to
+----------------------------------------------------------------------
+Epoch 39
+Training loss : 0.0541 | Validation loss : 5.2877
+Generated     : Harry looked at. “Why do you think  he wanted to referee your next match? He was trying  to make sure I didn’t do it again. Funny, really ... he  needn’t have bothered. I
+----------------------------------------------------------------------
+Epoch 40
+Training loss : 0.0556 | Validation loss : 5.3483
+Generated     : Harry looked at him, aching fit to  burst in the corridor outside the window. He did not  want to look as though anything odd had just  happened, seeing as Seamus had only just stopped  thinking Harry was a
+----------------------------------------------------------------------
+Epoch 41
+Training loss : 0.0459 | Validation loss : 5.3822
+Generated     : Harry looked at him.   “I was supposed to be here,” said Professor  McGonagall. “Your father told me all about  the boy, you ... it’s funny that he could play 
+----------------------------------------------------------------------
+Epoch 42
+Training loss : 0.0404 | Validation loss : 5.4483
+Generated     : Harry looked at him,  taken aback.   “You can’t get in for the head of the forest!”  said Ron. “Or both of us can get through and  talk away and just
+----------------------------------------------------------------------
+Epoch 43
+Training loss : 0.0308 | Validation loss : 5.2342
+Generated     : Harry looked at him, and felt almost at last,  trying to think what he wanted to do.   Everyone said, “Who’s Errol? He-Who-Must-  Must-Not-Be-N
+----------------------------------------------------------------------
+Epoch 44
+Training loss : 0.0677 | Validation loss : 5.3545
+Generated     : Harry looked at him. “I’ve got  all those injuries, and I’m afraid I’ll have to meet  here.”   “You can have it,” said Ron. �
+----------------------------------------------------------------------
+Epoch 45
+Training loss : 0.0465 | Validation loss : 5.3878
+Generated     : Harry looked at him,  taken aback.   “You can’t watch a lot,” said Ron, grinning. “Maybe —  you’re too busy, either, can’t you?
+----------------------------------------------------------------------
+Epoch 46
+Training loss : 0.0412 | Validation loss : 5.2956
+Generated     : Harry looked at him, and for  those silver goblets anyway.   “We were going to go to the hospital wing,” said  Hermione. “It’s okay, but we haven’t
+----------------------------------------------------------------------
+Epoch 47
+Training loss : 0.0779 | Validation loss : 5.3012
+Generated     : Harry looked at him.   “Well, I wish to,” said Harry. “Why are you waiting  to come back on?”   “Because the — the Dark Mark we know it’s
+----------------------------------------------------------------------
+Epoch 48
+Training loss : 0.0458 | Validation loss : 5.4760
+Generated     : Harry looked at him. He was now looking back at  the cat-and-gold and his mouth hanging open.   “What were you doing?” he said, pointing at  the solid wall. “What was the
+----------------------------------------------------------------------
+Epoch 49
+Training loss : 0.0397 | Validation loss : 5.2780
+Generated     : Harry looked at him in a strange mood, as he lay  between the feeling in his stomach.   “I suppose he’s lost track of time, being on the run,”  said Ron, looking highly dangerous.
+----------------------------------------------------------------------
+Epoch 50
+Training loss : 0.0557 | Validation loss : 5.3636
+Generated     : Harry looked at him,  and quickly faced the front again.   “You’re half-giant,” said Lupin, looking up at Hagrid. “The  only thing to do.” 
+----------------------------------------------------------------------
